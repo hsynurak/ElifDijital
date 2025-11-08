@@ -1,0 +1,460 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="tr">
+     <head>
+          <meta charset="UTF-8">
+          <meta name="viewport" content="width=device-width, initial-scale=1.0">
+          <title>Elif Dijital Baskı</title>
+          <link rel="icon" type="image/x-icon" href="{% static 'img/logo02.png' %}">
+          <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+          <link rel="preconnect" href="https://fonts.googleapis.com">
+          <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+          <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+          <link rel="stylesheet" href="{% static 'css/style.css' %}">
+     </head>
+     <body>
+          <nav class="navbar" id="navbar">
+               <div class="logo-container">
+                    <img id="siteLogo" src="{% static 'img/logo01.png' %}" alt="Elif Dijital Baskı Logo" class="logo" role="link" tabindex="0" style="cursor:pointer;">                    <!--<span class="brand-name"></span>-->
+               </div>
+               <ul class="nav-links" id="navLinks">
+                    <li><a data-target="home"><i class="fas fa-home"></i> ANA SAYFA</a></li>
+                    <li><a data-target="products"><i class="fas fa-info-circle"></i> HAKKIMIZDA</a></li>
+                    <li><a data-target="gallery-slider"><i class="fas fa-images"></i> ÇALIŞMA ALANLARIMIZ</a></li>
+                    <li><a data-target="rate-list"><i class="fas fa-route"></i> BİR DESENİN SERÜVENİ</a></li>
+                    <li><a data-target="contact"><i class="fas fa-envelope"></i> İLETİŞİM</a></li>
+               </ul>
+               <div class="hamburger" id="hamburger" aria-label="menu" role="button">
+                    <i class="fas fa-bars"></i>
+               </div>
+          </nav>
+
+          <main class="sections-wrapper" id="sectionsWrapper">
+               <section id="home" class="page-section">
+                    <div class="section-content">
+                         <div class="slider">
+                              <div class="slides">
+                                   <div class="slide active"><img src="{% static 'img/slider1.jpg' %}" alt="Vitrin görseli 1"></div>
+                                   <div class="slide"><img src="{% static 'img/slider2.jpg' %}" alt="Vitrin görseli 2"></div>
+                                   <div class="slide"><img src="{% static 'img/slider3.jpg' %}" alt="Vitrin görseli 2"></div>
+                              </div>
+                              <button class="prev" aria-label="Previous Slide">&lt;</button>
+                              <button class="next" aria-label="Next Slide">&gt;</button>
+                         </div>
+                    </div>
+               </section>
+
+               <section id="products" class="page-section">
+                    <div class="section-content">
+                         <h1>Üretici Taleplerine Yönelik Esnek Çözümler</h1>
+                         <p>Üreticilerin taleplerine öncelik tanımaktayız. Firmamız, kumaşa baskı tekniklerinden süblimasyon dijital baskıyı uygulamaktadır.</p>
+                         <p>20 yıllık tekstil deneyimimizle; tasarımdan üretime, kalite standartlarından sevkiyata kadar sürecin her adımında güvenilir ve esnek çözümler sunuyoruz.</p>
+                         <p>Kurulduğumuz günden bu yana amacımız; müşterilerimizin hız, kalite ve esneklik beklentilerini aynı anda karşılayan bir üretim deneyimi sunmaktır. Tasarım ekibimiz trendlere hâkim referanslarla çalışır, üretim tarafımız ise siparişin ölçeğine bakmaksızın zamanında teslim prensibiyle hareket eder. Dijital süblimasyon altyapımız, kısa terminli koleksiyon denemelerinden seri üretime uzanan geniş bir yelpazede güven verir.</p>
+                         <p>Yalnızca baskı yapmakla kalmayız; doğru ham madde seçimi, renk yönetimi, numune–onay süreci ve sevkiyat planlamasını tek bir akışta toplarız. Müşterilerimizle şeffaf iletişim kurar, her adımda ölçülebilir kalite göstergeleri ile raporlama yaparız. Böylece hem küçük adetli denemelerde hem de büyük metrajlı işlerde aynı standardı koruruz.</p>
+                    </div>
+               </section>
+
+               <section id="gallery-slider" class="page-section">
+                    <div class="section-content">
+                         <h1>Ekipman ve Çalışma Alanlarımız</h1>
+                         <div id="gallery" class="gallery" aria-label="Çalışma Alanı Galerisi">
+                              <button class="g-prev" aria-label="Önceki Görsel" tabindex="0">&lt;</button>
+                              <div class="gallery-viewport">
+                                   <div class="gallery-track">
+                                        <div class="gallery-item">
+                                             <img src="{% static 'img/img8.jpeg' %}" data-large="{% static 'img/img8.jpeg' %}" alt="Çalışma alanı 1">
+                                        </div>
+                                        <div class="gallery-item">
+                                             <img src="{% static 'img/img5.jpeg' %}" data-large="{% static 'img/img5.jpeg' %}" alt="Çalışma alanı 1">
+                                        </div>
+                                        <div class="gallery-item">
+                                             <img src="{% static 'img/img3.jpeg' %}" data-large="{% static 'img/img3.jpeg' %}" alt="Çalışma alanı 1">
+                                        </div>
+                                   </div>
+                              </div>
+                              <button class="g-next" aria-label="Sonraki Görsel" tabindex="0">&gt;</button>
+                         </div>
+
+                         <div id="lightbox" class="lightbox" aria-modal="true" role="dialog" aria-label="Büyük Görsel" hidden>
+                              <button class="lb-close" aria-label="Kapat">×</button>
+                              <button class="lb-prev" aria-label="Önceki">&#10094;</button>
+                              <img class="lb-image" alt="Büyük görsel">
+                              <button class="lb-next" aria-label="Sonraki">&#10095;</button>
+                         </div>
+                    </div>
+               </section>
+
+               <section id="rate-list" class="page-section">
+                    <div class="section-content">
+                         <h1>Bir Desenin Serüveni</h1>
+                         <p>Ürünün fikirden sevkiyata uzanan üretim sürecini adım adım keşfedin.</p>
+
+                         <div id="process" class="process" aria-label="Üretim Süreci">
+                              <button class="p-prev" aria-label="Önceki Adım">&lt;</button>
+                              <div class="process-viewport">
+                                   <div class="process-track">
+                                        <article class="process-card">
+                                             <img src="{% static 'img/img10.jpeg' %}" alt="Tasarım ve Çizim">
+                                             <h3>Model Tasarım</h3>
+                                        </article>
+                                        <article class="process-card">
+                                             <img src="{% static 'img/img11.jpg' %}" alt="Grafik Tasarım">
+                                             <h3>Grafik Tasarım</h3>
+                                        </article>
+                                        <article class="process-card">
+                                             <img src="{% static 'img/img8.jpeg' %}" alt="Dijital Baskı Üretimi">
+                                             <h3>Dijital Baskı</h3>
+                                        </article>
+                                        <article class="process-card">
+                                             <img src="{% static 'img/img13.jpeg' %}" alt="Pres">
+                                             <h3>Presleme İşlemi</h3>
+                                        </article>
+                                        <article class="process-card">
+                                             <img src="{% static 'img/img14.jpeg' %}" alt="Hazır">
+                                             <h3>Kullanıma Hazır Renkli Tasarımlar</h3>
+                                        </article>
+                                   </div>
+                              </div>
+                              <button class="p-next" aria-label="Sonraki Adım">&gt;</button>
+                         </div>
+                    </div>
+               </section>
+
+               <section id="contact" class="page-section">
+                    <div class="section-content">
+                         <h1>İLETİŞİM</h1>
+                         <p>Adres, telefon ve konum bilgileri. Harita üzerinden yol tarifi alabilirsiniz.</p>
+
+                         <div class="contact-grid">
+                              <div class="map-wrap" aria-label="Harita">
+                                   <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3007.9122841042736!2d28.9695150767273!3d41.0709099713419!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14cab6df69b233c3%3A0xb412615f4731426d!2sElif%20Dijital%20Bask%C4%B1%20ve%20Kuma%C5%9F%20San.%20Tic.%20Ltd.%20%C5%9Eti.!5e0!3m2!1str!2str!4v1762078609942!5m2!1str!2str" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                              </div>
+                              <div class="info">
+                                   <h3><i class="fas fa-map-marker-alt"></i> Adres & İletişim</h3>
+                                   <div><strong>Adres:</strong>  Gürsel Mahallesi Eski Beşiktaş Caddesi Berkay Sokak No: 3/2 Kağıthane / İstanbul</div>
+                                   <div><strong>Telefon:</strong>  +90 (212) 220 83 25 <a href="tel:+902122208325" aria-label="Telefon ara"></a></div>
+                                   <div><strong>E-posta:</strong>  info@elifdijitalbaski.com <a href="mailto:info@elifdijitalbaski.com" aria-label="E-posta gönder"></a></div>
+                                   <div class="quick-actions">
+                                        <a class="btn" href="https://maps.app.goo.gl/PRyKhvyvkL8APosK9" target="_blank" rel="noopener" aria-label="Yol tarifi al">
+                                             <i class="fas fa-route"></i> Yol Tarifi
+                                        </a>
+                                        <a class="btn" href="mailto:info@elifdijitalbaski.com" aria-label="E-Posta">
+                                             <i class="fas fa-envelope"></i> E-Posta
+                                        </a>
+                                   </div>
+                              </div>
+                         </div>
+                    </div>
+               </section>
+          </main>
+
+          <script>
+               (function(){
+               const navbar = document.getElementById('navbar');
+               const navLinks = document.getElementById('navLinks');
+               const hamburger = document.getElementById('hamburger');
+               const wrapper = document.getElementById('sectionsWrapper');
+               const links = navLinks ? navLinks.querySelectorAll('a[data-target]') : [];
+               const siteLogo = document.getElementById('siteLogo');
+               const slides = document.querySelector('.slides');
+               const slideElements = document.querySelectorAll('.slide');
+               const prevButton = document.querySelector('.prev');
+               const nextButton = document.querySelector('.next');
+               let currentIndex = 0;
+               let resizeTimer = null;
+
+               function updateNavHeight() {
+                    if (!navbar || !wrapper) return;
+                    const h = Math.round(navbar.getBoundingClientRect().height);
+                    document.documentElement.style.setProperty('--nav-h', h + 'px');
+                    // wrapper pozisyonu CSS ile top: var(--nav-h) kullandığı için ek düzenleme
+                    wrapper.style.top = h + 'px';
+                    wrapper.style.height = `calc(100vh - ${h}px)`;
+               }
+
+               // Smooth scroll wrapper içinde hedefe kaydırma
+               function goToSection(id) {
+                    const target = document.getElementById(id);
+                    if (!target || !wrapper) return;
+                    // Kapanması gerekiyorsa mobil menüyü kapat
+                    if (navLinks && navLinks.classList.contains('active')) {
+                         navLinks.classList.remove('active');
+                         // menü kapanma animasyonu için kısa gecikme
+                         setTimeout(() => scrollToTarget(target), 160);
+                    } else {
+                         scrollToTarget(target);
+                    }
+               }
+
+               function scrollToTarget(target) {
+                    // target.offsetTop wrapper'a göre hesaplanır (sections wrapper içinde)
+                    const top = target.offsetTop;
+                    wrapper.scrollTo({ top, behavior: 'smooth' });
+                    // Erişilebilirlik: odaklama
+                    target.setAttribute('tabindex', '-1');
+                    target.focus({ preventScroll: true });
+               }
+
+               function updateSlider() {
+                    const sliderEl = document.querySelector('#home .slider');
+                    if (!sliderEl) return;
+                    const width = sliderEl.clientWidth;
+                    const offsetPx = -currentIndex * width;
+                    slides.style.transform = `translateX(${offsetPx}px)`;
+               }
+
+               // Event bağlamaları
+               if (hamburger) {
+                    hamburger.addEventListener('click', () => {
+                         navLinks.classList.toggle('active');
+                         // menü açıldığında veya kapanırken navbar yüksekliği değişebilir
+                         setTimeout(updateNavHeight, 160);
+                    });
+               }
+
+               links.forEach(a => {
+                    a.addEventListener('click', (e) => {
+                         e.preventDefault();
+                         const id = a.getAttribute('data-target');
+                         if (id) goToSection(id);
+                    });
+                    a.addEventListener('keydown', (e) => {
+                         if (e.key === 'Enter' || e.key === ' ') {
+                              e.preventDefault();
+                              const id = a.getAttribute('data-target');
+                              if (id) goToSection(id);
+                         }
+                    });
+               });
+
+               if (siteLogo) {
+                    siteLogo.addEventListener('click', () => goToSection('home'));
+                    siteLogo.addEventListener('keydown', (e) => {
+                         if (e.key === 'Enter' || e.key === ' ') {
+                              e.preventDefault();
+                              goToSection('home');
+                         }
+                    });
+               }
+
+               // Yeniden boyutlandırma debounced
+               window.addEventListener('resize', () => {
+                    clearTimeout(resizeTimer);
+                    resizeTimer = setTimeout(() => { updateNavHeight(); updateSlider(); }, 120);
+               });
+
+               // İlk yükleme
+               window.addEventListener('load', () => {
+                    updateNavHeight();
+                    // sayfa yenilendiğinde wrapper'ı en üste al
+                    if (wrapper) wrapper.scrollTo({ top: 0 });
+               });
+
+               // Ayrıca DOMContentLoaded ile güvenli başlangıç
+               document.addEventListener('DOMContentLoaded', updateNavHeight);
+
+               prevButton.addEventListener('click', () => {
+                    currentIndex = (currentIndex === 0) ? slideElements.length - 1 : currentIndex - 1;
+                    updateSlider();
+               });
+            
+               nextButton.addEventListener('click', () => {
+                    currentIndex = (currentIndex === slideElements.length - 1) ? 0 : currentIndex + 1;
+                    updateSlider();
+               });
+               
+               // ===== Gallery (gallery-slider) logic =====
+               const gallery = document.getElementById('gallery');
+               const track = gallery ? gallery.querySelector('.gallery-track') : null;
+               const items = gallery ? Array.from(gallery.querySelectorAll('.gallery-item')) : [];
+               const gPrev = gallery ? gallery.querySelector('.g-prev') : null;
+               const gNext = gallery ? gallery.querySelector('.g-next') : null;
+               const lightbox = document.getElementById('lightbox');
+               const lbImg = lightbox ? lightbox.querySelector('.lb-image') : null;
+               const lbPrev = lightbox ? lightbox.querySelector('.lb-prev') : null;
+               const lbNext = lightbox ? lightbox.querySelector('.lb-next') : null;
+               const lbClose = lightbox ? lightbox.querySelector('.lb-close') : null;
+               let gIndex = 0; // first visible item index for slider viewport
+               let lbIndex = 0; // currently opened image index
+
+               function visiblePerView() {
+                    if (!gallery) return 1;
+                    const w = gallery.clientWidth;
+                    if (w < 560) return 1;
+                    if (w < 900) return 2;
+                    return 3;
+               }
+
+               function updateGallery() {
+                    if (!track || items.length === 0 || !gallery) return;
+                    // viewport genişliğini al
+                    const viewportWidth = gallery.querySelector('.gallery-viewport')?.clientWidth || gallery.clientWidth;
+                    const gap = 12; // matches CSS gap
+                    // Her item %100 genişlikte olduğu için (flex: 0 0 100%)
+                    // Her adımda bir item kaydırıyoruz
+                    const step = viewportWidth + gap;
+                    const maxIndex = Math.max(0, items.length - 1);
+                    if (gIndex > maxIndex) gIndex = maxIndex;
+                    const offset = -gIndex * step;
+                    track.style.transform = `translateX(${offset}px)`;
+               }
+
+               function galleryPrev() {
+                    if (items.length === 0) return;
+                    // İlk görseldeyse en sona dön, değilse bir önceki görsele git
+                    gIndex = (gIndex === 0) ? items.length - 1 : gIndex - 1;
+                    updateGallery();
+               }
+               function galleryNext() {
+                    if (items.length === 0) return;
+                    // Son görseldeyse en başa dön, değilse bir sonraki görsele git
+                    gIndex = (gIndex === items.length - 1) ? 0 : gIndex + 1;
+                    updateGallery();
+               }
+
+               if (gPrev) {
+                    gPrev.addEventListener('click', (e) => {
+                         e.preventDefault();
+                         e.stopPropagation();
+                         galleryPrev();
+                    });
+               }
+               if (gNext) {
+                    gNext.addEventListener('click', (e) => {
+                         e.preventDefault();
+                         e.stopPropagation();
+                         galleryNext();
+                    });
+               }
+
+               // open lightbox on click
+               items.forEach((it, idx) => {
+                    const img = it.querySelector('img');
+                    if (!img) return;
+                    img.addEventListener('click', () => {
+                         lbIndex = idx;
+                         openLightbox();
+                    });
+               });
+
+               function openLightbox() {
+                    if (!lightbox || !lbImg) return;
+                    const src = items[lbIndex]?.querySelector('img')?.getAttribute('data-large') || items[lbIndex]?.querySelector('img')?.src;
+                    lbImg.src = src || '';
+                    lightbox.hidden = false;
+                    document.body.style.overflow = 'hidden';
+               }
+               function closeLightbox() {
+                    if (!lightbox) return;
+                    lightbox.hidden = true;
+                    document.body.style.overflow = '';
+               }
+               function lightboxPrev() {
+                    lbIndex = (lbIndex === 0) ? items.length - 1 : lbIndex - 1;
+                    openLightbox();
+               }
+               function lightboxNext() {
+                    lbIndex = (lbIndex === items.length - 1) ? 0 : lbIndex + 1;
+                    openLightbox();
+               }
+
+               if (lbClose) lbClose.addEventListener('click', closeLightbox);
+               if (lbPrev) lbPrev.addEventListener('click', lightboxPrev);
+               if (lbNext) lbNext.addEventListener('click', lightboxNext);
+               if (lightbox) {
+                    lightbox.addEventListener('click', (e) => {
+                         if (e.target === lightbox) closeLightbox();
+                    });
+               }
+               document.addEventListener('keydown', (e) => {
+                    if (lightbox && !lightbox.hidden) {
+                         if (e.key === 'Escape') closeLightbox();
+                         if (e.key === 'ArrowLeft') lightboxPrev();
+                         if (e.key === 'ArrowRight') lightboxNext();
+                    }
+               });
+
+               // ensure correct sizes on load and resize
+               // Gallery'i DOM yüklendikten sonra güncelle
+               window.addEventListener('load', () => {
+                    setTimeout(() => updateGallery(), 100);
+               });
+               document.addEventListener('DOMContentLoaded', () => {
+                    setTimeout(() => updateGallery(), 100);
+               });
+               
+               window.addEventListener('resize', () => {
+                    // keep previous resize debouncing
+                    clearTimeout(resizeTimer);
+                    resizeTimer = setTimeout(() => { 
+                         updateNavHeight(); 
+                         updateSlider(); 
+                         updateGallery(); 
+                    }, 120);
+               });
+
+               // ===== Process slider (rate-list) logic =====
+               const process = document.getElementById('process');
+               const pTrack = process ? process.querySelector('.process-track') : null;
+               const pCards = process ? Array.from(process.querySelectorAll('.process-card')) : [];
+               const pPrev = process ? process.querySelector('.p-prev') : null;
+               const pNext = process ? process.querySelector('.p-next') : null;
+               let pIndex = 0;
+
+               function processPerView() {
+                    if (!process) return 1;
+                    const w = process.clientWidth;
+                    return w < 900 ? 1 : 2;
+               }
+
+               function updateProcess() {
+                    if (!pTrack || pCards.length === 0) return;
+                    const first = pCards[0].getBoundingClientRect();
+                    const gap = 16; // must match CSS
+                    const step = first.width + gap;
+                    const max = Math.max(0, pCards.length - processPerView());
+                    if (pIndex > max) pIndex = max;
+                    const offset = -pIndex * step;
+                    pTrack.style.transform = `translateX(${offset}px)`;
+               }
+
+               function processPrev() { pIndex = Math.max(0, pIndex - 1); updateProcess(); }
+               function processNext() { const max = Math.max(0, pCards.length - processPerView()); pIndex = Math.min(max, pIndex + 1); updateProcess(); }
+
+               if (pPrev) pPrev.addEventListener('click', processPrev);
+               if (pNext) pNext.addEventListener('click', processNext);
+
+               // swipe support
+               let touchStartX = 0; let touchActive = false;
+               if (process) {
+                    process.addEventListener('touchstart', (e) => { touchActive = true; touchStartX = e.touches[0].clientX; }, { passive: true });
+                    process.addEventListener('touchmove', (e) => {
+                         if (!touchActive) return;
+                         const dx = e.touches[0].clientX - touchStartX;
+                         if (Math.abs(dx) > 40) {
+                              touchActive = false;
+                              if (dx < 0) processNext(); else processPrev();
+                         }
+                    }, { passive: true });
+                    process.addEventListener('touchend', () => { touchActive = false; });
+               }
+
+               // keyboard arrows when section focused
+               const rateSection = document.getElementById('rate-list');
+               if (rateSection) {
+                    rateSection.addEventListener('keydown', (e) => {
+                         if (e.key === 'ArrowLeft') processPrev();
+                         if (e.key === 'ArrowRight') processNext();
+                    });
+               }
+
+               updateProcess();
+               window.addEventListener('resize', () => {
+                    clearTimeout(resizeTimer);
+                    resizeTimer = setTimeout(() => { updateProcess(); }, 140);
+               });
+               })();
+
+          </script>
+     </body>
+</html>
